@@ -1,0 +1,23 @@
+{
+  "name": "telegram-file-link",
+  "main": "worker.js",
+  "compatibility_date": "2026-04-01",
+  "workers_dev": true,
+  "minify": true,
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "TRANSFERS",
+        "class_name": "Transfers"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "Transfers"
+      ]
+    }
+  ]
+}

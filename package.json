@@ -1,0 +1,28 @@
+{
+  "name": "telegram-file-link",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A Cloudflare Worker Telegram bot that turns forwarded files into public download links, backed by any S3-compatible storage.",
+  "license": "MIT",
+  "author": "guftall",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "connect": "node connect.js",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "wrangler": "^4.90.0"
+  },
+  "dependencies": {
+    "@fuman/net": "^0.0.24",
+    "@mtcute/core": "^0.32.9",
+    "@mtcute/wasm": "^0.32.9",
+    "@mtcute/web": "^0.32.9",
+    "aws4fetch": "^1.0.20"
+  }
+}
